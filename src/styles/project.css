@@ -1,0 +1,10 @@
+.project-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}

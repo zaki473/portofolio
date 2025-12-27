@@ -1,0 +1,18 @@
+.navbar {
+  width: 100%;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between; /* Ini baru jalan kalau container punya lebar */
+  align-items: center;
+}
+
+/* Hilangkan dot pada link navbar */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}

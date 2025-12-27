@@ -1,0 +1,15 @@
+/* src/styles/hero.css */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;      /* Tengah vertikal */
+  justify-content: center;   /* Tengah horizontal */
+}
+
+.hero .container {
+  display: flex;
+  flex-direction: column;
+  /* Jika ingin teks h1 dan p ikut ke tengah, aktifkan baris di bawah: */
+  /* align-items: center; 
+     text-align: center; */
+}
